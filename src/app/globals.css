@@ -1,26 +1,236 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* =========================================================
+   FLAGSHIP DEFAULT: Midnight Vision (Deep Navy · Obsidian · Electric Cyan · Champagne)
+   ========================================================= */
+:root,
+html[data-theme="midnight"] {
+  --bg-canvas: #050b18;
+  --bg-surface: #0b1326;
+  --bg-subtle: #111d38;
+  --bg-chamber: #03060c;
+  --bg-chamber-elevated: #0a1224;
+  --bg-glass: rgba(11, 19, 38, 0.72);
+
+  --border-subtle: rgba(125, 211, 252, 0.14);
+  --border-strong: rgba(0, 229, 255, 0.32);
+
+  --ink-primary: #f8fafc;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-inverse: #03060c;
+
+  --accent-indigo: #00e5ff;
+  --accent-indigo-hover: #7dd3fc;
+  --accent-amber: #e2c799;
+  --accent-amber-soft: rgba(226, 199, 153, 0.14);
+  --accent-teal: #2dd4bf;
+  --accent-teal-soft: rgba(45, 212, 191, 0.14);
+  --accent-crimson: #fb7185;
+  --accent-crimson-soft: rgba(251, 113, 133, 0.16);
+
+  --hero-glow-1: rgba(0, 229, 255, 0.18);
+  --hero-glow-2: rgba(226, 199, 153, 0.12);
+}
+
+/* =========================================================
+   LIGHT THEME: Pearl Daylight (Pearl White · Midnight Navy · Electric Cyan)
+   ========================================================= */
+html[data-theme="alabaster"] {
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f7;
+  --bg-chamber: #03060c;
+  --bg-chamber-elevated: #0b1326;
+  --bg-glass: rgba(255, 255, 255, 0.78);
+
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --ink-primary: #050b18;
+  --ink-secondary: #334155;
+  --ink-muted: #64748b;
+  --ink-inverse: #f8fafc;
+
+  --accent-indigo: #0b1f3a;
+  --accent-indigo-hover: #050b18;
+  --accent-amber: #b8945c;
+  --accent-amber-soft: #f6efe2;
+  --accent-teal: #0d9488;
+  --accent-teal-soft: #e0f5f2;
+  --accent-crimson: #dc2626;
+  --accent-crimson-soft: #fee2e2;
+
+  --hero-glow-1: rgba(0, 229, 255, 0.12);
+  --hero-glow-2: rgba(11, 31, 58, 0.08);
+}
+
+/* =========================================================
+   DARK THEME: Obsidian Champagne
+   ========================================================= */
+html[data-theme="obsidian"] {
+  --bg-canvas: #03060c;
+  --bg-surface: #0c1018;
+  --bg-subtle: #151b28;
+  --bg-chamber: #020408;
+  --bg-chamber-elevated: #0c1018;
+  --bg-glass: rgba(12, 16, 24, 0.78);
+
+  --border-subtle: rgba(226, 199, 153, 0.14);
+  --border-strong: rgba(226, 199, 153, 0.34);
+
+  --ink-primary: #f8fafc;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-inverse: #03060c;
+
+  --accent-indigo: #e2c799;
+  --accent-indigo-hover: #f3dfb8;
+  --accent-amber: #00e5ff;
+  --accent-amber-soft: rgba(0, 229, 255, 0.14);
+  --accent-teal: #2dd4bf;
+  --accent-teal-soft: rgba(45, 212, 191, 0.14);
+  --accent-crimson: #f87171;
+  --accent-crimson-soft: rgba(248, 113, 113, 0.16);
+
+  --hero-glow-1: rgba(226, 199, 153, 0.16);
+  --hero-glow-2: rgba(0, 229, 255, 0.12);
+}
+
+/* =========================================================
+   LIGHT THEME: Emerald Botanical
+   ========================================================= */
+html[data-theme="emerald"] {
+  --bg-canvas: #f2f6f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e5eee9;
+  --bg-chamber: #04100e;
+  --bg-chamber-elevated: #0b211d;
+  --bg-glass: rgba(255, 255, 255, 0.78);
+
+  --border-subtle: #d6e2dc;
+  --border-strong: #b4c8be;
+
+  --ink-primary: #061a17;
+  --ink-secondary: #334e49;
+  --ink-muted: #5c7670;
+  --ink-inverse: #f2f6f4;
+
+  --accent-indigo: #0f4c45;
+  --accent-indigo-hover: #08332e;
+  --accent-amber: #b8863b;
+  --accent-amber-soft: #f4ebd8;
+  --accent-teal: #0d7a6c;
+  --accent-teal-soft: #dcf2ee;
+  --accent-crimson: #b91c1c;
+  --accent-crimson-soft: #fde8e8;
+
+  --hero-glow-1: rgba(15, 76, 69, 0.12);
+  --hero-glow-2: rgba(184, 134, 59, 0.12);
+}
+
+/* High-Contrast Clinical Mode (WCAG AAA >= 7:1) */
+html[data-contrast="high"] {
+  --bg-canvas: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2f2f2;
+  --bg-chamber: #000000;
+  --bg-chamber-elevated: #111111;
+  --bg-glass: #ffffff;
+
+  --border-subtle: #111318;
+  --border-strong: #000000;
+
+  --ink-primary: #000000;
+  --ink-secondary: #111318;
+  --ink-muted: #222222;
+  --ink-inverse: #ffffff;
+
+  --accent-indigo: #0a1a3a;
+  --accent-indigo-hover: #000000;
+  --accent-amber: #8a5300;
+  --accent-teal: #0b4f49;
+  --accent-crimson: #990000;
+}
+
+html[data-text-scale="100"] { font-size: 100%; }
+html[data-text-scale="115"] { font-size: 115%; }
+html[data-text-scale="130"] { font-size: 130%; }
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-chamber: var(--bg-chamber);
+  --color-chamber-elevated: var(--bg-chamber-elevated);
+
+  --color-hairline: var(--border-subtle);
+  --color-hairline-strong: var(--border-strong);
+
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-inverse: var(--ink-inverse);
+
+  --color-indigo: var(--accent-indigo);
+  --color-indigo-hover: var(--accent-indigo-hover);
+  --color-amber: var(--accent-amber);
+  --color-amber-soft: var(--accent-amber-soft);
+  --color-teal: var(--accent-teal);
+  --color-teal-soft: var(--accent-teal-soft);
+  --color-crimson: var(--accent-crimson);
+  --color-crimson-soft: var(--accent-crimson-soft);
+
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-jetbrains);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  scroll-behavior: smooth;
+  transition: background-color 280ms ease, color 280ms ease;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.optical-aura {
+  background-image:
+    radial-gradient(circle at 18% 12%, var(--hero-glow-1), transparent 44%),
+    radial-gradient(circle at 82% 18%, var(--hero-glow-2), transparent 46%);
+}
+
+.glass-card {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow:
+    0 20px 48px -16px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Pearl-White Light Contrast Band (for alternating light/dark rhythm) */
+.pearl-band {
+  background-color: #f8fafc;
+  color: #050b18;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 2px;
 }
